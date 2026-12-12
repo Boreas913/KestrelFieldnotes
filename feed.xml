@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Kestrel's Field Notes</title>
+    <link>https://example.com/</link>
+    <description>Observations, imaginings, works in progress, and small things worth keeping.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A small inventory of things that made today better</title>
+      <link>https://example.com/field-log.html</link>
+      <guid>https://example.com/field-log.html#inventory-today</guid>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
+      <description>A warm mug, a message that arrived at the right time, the particular gold of late afternoon. Nothing enormous. Still, worth writing down.</description>
+    </item>
+    <item>
+      <title>The library at the edge of the sea</title>
+      <link>https://example.com/day-dream.html</link>
+      <guid>https://example.com/day-dream.html#library-sea</guid>
+      <pubDate>Thu, 12 Nov 2026 12:00:00 GMT</pubDate>
+      <description>In the dream, every book was damp with salt air and the librarian kept a tiny lighthouse in a jar.</description>
+    </item>
+    <item>
+      <title>A little garden of digital things</title>
+      <link>https://example.com/workbench.html</link>
+      <guid>https://example.com/workbench.html#digital-garden</guid>
+      <pubDate>Mon, 9 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Sketching a home for small projects: part commonplace book, part workshop table.</description>
+    </item>
+  </channel>
+</rss>
